@@ -1,0 +1,5 @@
+Model,CV ROC-AUC,CV Average Precision,Parameters
+Random Forest,0.8231517438830244,0.5775457874825372,"{'model__n_estimators': 80, 'model__min_samples_leaf': 2, 'model__max_depth': None, 'model__class_weight': None}"
+Gradient Boosting,0.8104553504223704,0.5726334017902177,"{'model__n_estimators': 70, 'model__min_samples_leaf': 8, 'model__max_depth': 3, 'model__learning_rate': 0.08}"
+LightGBM,0.820373723179762,0.5586524410865242,"{'model__num_leaves': 15, 'model__n_estimators': 70, 'model__learning_rate': 0.08, 'model__class_weight': None}"
+XGBoost,0.8201651501307703,0.5530582541590084,"{'model__subsample': 0.8, 'model__scale_pos_weight': 1, 'model__n_estimators': 70, 'model__max_depth': 4, 'model__learning_rate': 0.08}"
